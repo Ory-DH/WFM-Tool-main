@@ -10,6 +10,8 @@ from matplotlib.backends.backend_tkagg import FigureCanvasTkAgg
 from tkinter import filedialog, messagebox
 from datetime import datetime, timedelta
 
+# Testing new layout split
+
 ctk.set_appearance_mode("Light")
 ctk.set_default_color_theme("blue")
 
